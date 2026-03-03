@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LaunchDarkly Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <label>User Type: </label>
+        <select id="userSelector">
+            <option value="standard">Standard</option>
+            <option value="premium">Premium</option>
+        </select>
+        <p>Active Algorithm: <strong id="algoStatus">Loading...</strong></p>
+    </div>
+
+    <hr>
+
+    <h3>Recommendations</h3>
+    <div id="productsList"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

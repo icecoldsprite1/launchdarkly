@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (CRITICAL: Do not commit your LaunchDarkly SDK Key)
+.env
+.env.test
+.env.production
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS generated files (macOS/Windows noise)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
